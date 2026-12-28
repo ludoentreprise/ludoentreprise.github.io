@@ -91,6 +91,13 @@ footer h3{color:var(--papier);font-size:16px;margin:34px 0 10px;letter-spacing:.
  section{padding:64px 0}
  .hero{padding-top:56px}
 }
+.humain{background:var(--nuit);color:var(--papier)}
+.humain-grille{display:grid;grid-template-columns:.85fr 1.15fr;gap:64px;align-items:center}
+.humain img{width:100%;height:auto;display:block;border-top:6px solid var(--or)}
+.humain h2{color:var(--papier)}
+.humain p{color:#ddd5bf;font-size:18px;margin-top:22px;max-width:560px}
+.signature{font-family:Georgia,serif;font-style:italic;font-size:30px;color:var(--or);margin-top:28px}
+@media(max-width:860px){.humain-grille{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
 </style>
 </head>
@@ -160,6 +167,17 @@ footer h3{color:var(--papier);font-size:16px;margin:34px 0 10px;letter-spacing:.
 <li>Mini-bilan mensuel</li>
 <li>Vous restez propriétaire de votre fiche et de vos avis</li>
 </ul>
+</div>
+</div></section>
+
+<section class="humain"><div class="wrap humain-grille">
+<img src="ludovic.jpg" width="560" height="560" loading="lazy" alt="Ludovic Renaudin, fondateur de Ludo Entreprise">
+<div>
+<p class="sur">Qui écrit vos réponses ?</p>
+<h2>Un humain.<br>Pas un logiciel.</h2>
+<p>Je m'appelle Ludovic. Quand un client laisse un avis à votre établissement, c'est moi qui le lis, moi qui rédige la réponse, dans votre ton, en tenant compte de ce qui s'est vraiment passé. Vos clients le sentent, et c'est exactement pour ça que ça marche.</p>
+<p>Vous avez une question, un avis délicat, un doute ? Vous m'appelez directement. Pas de support impersonnel, pas de ticket numéroté.</p>
+<div class="signature">Ludovic Renaudin</div>
 </div>
 </div></section>
 
